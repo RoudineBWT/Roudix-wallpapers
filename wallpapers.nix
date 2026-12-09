@@ -1,0 +1,13 @@
+# One entry per wallpaper. The file must be wallpapers/roudix-<id>.png (2560x1440).
+# `name` is the display name in the GNOME picker and the suffix of the KDE package id.
+[
+  { id = "forge";    name = "Forge"; }
+  { id = "kirigami"; name = "Kirigami"; }
+  { id = "amber";    name = "Amber"; }
+  { id = "relic";    name = "Relic"; }
+  { id = "basalt";   name = "Basalt"; }
+  { id = "vortex";   name = "Vortex"; }
+  { id = "honey";    name = "Honey"; }
+  { id = "filament"; name = "Filament"; }
+  { id = "dawn";     name = "Dawn"; }
+]
