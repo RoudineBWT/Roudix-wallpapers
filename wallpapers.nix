@@ -23,4 +23,9 @@
   { id = "grove";      name = "Grove"; }
   { id = "clockwork";  name = "Clockwork"; }
   { id = "sanctuary";  name = "Sanctuary"; }
+  { id = "rooftop";    name = "Rooftop"; }
+  { id = "charge";     name = "Charge"; }
+  { id = "hero";       name = "Hero"; }
+  { id = "ready";      name = "Ready"; }
+  { id = "harvest";    name = "Harvest"; }
 ]
