@@ -28,4 +28,11 @@
   { id = "hero";       name = "Hero"; }
   { id = "ready";      name = "Ready"; }
   { id = "harvest";    name = "Harvest"; }
+  { id = "canopy";     name = "Canopy"; }
+  { id = "millstream"; name = "Millstream"; }
+  { id = "furrow";     name = "Furrow"; }
+  { id = "mesa";       name = "Mesa"; }
+  { id = "hamlet";     name = "Hamlet"; }
+  { id = "beacon";     name = "Beacon"; }
+  { id = "nocturne";   name = "Nocturne"; }
 ]
