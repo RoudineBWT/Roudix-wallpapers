@@ -35,4 +35,11 @@
   { id = "hamlet";     name = "Hamlet"; }
   { id = "beacon";     name = "Beacon"; }
   { id = "nocturne";   name = "Nocturne"; }
+  { id = "leap";       name = "Leap"; }
+  { id = "jubilee";    name = "Jubilee"; }
+  { id = "supernova";  name = "Supernova"; }
+  { id = "spacewalk";  name = "Spacewalk"; }
+  { id = "confluence"; name = "Confluence"; }
+  { id = "corona";     name = "Corona"; }
+  { id = "flare";      name = "Flare"; }
 ]
